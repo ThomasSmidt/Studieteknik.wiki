@@ -8,5 +8,7 @@
 * [Images](https://github.com/ThomasSmidt/Studieteknik/blob/main/4.png)
 * [Blockquotes](https://github.com/ThomasSmidt/Studieteknik/blob/main/5.png)
 * [Lists](https://github.com/ThomasSmidt/Studieteknik/blob/main/6.png)
-* [Paragraphs](https://github.com/ThomasSmidt/Studieteknik/blob/main/9.png)
+* [Paragraphs](https://github.com/ThomasSmidt/Studieteknik/blob/main/9.png)  
+
+[My Board](https://github.com/users/ThomasSmidt/projects/2/views/1)
 

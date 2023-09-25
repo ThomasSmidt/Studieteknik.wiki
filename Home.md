@@ -1,1 +1,12 @@
-Welcome to the Studieteknik wiki!
+# Studieteknik
+
+### [Se Målpind]()
+### Markdown [Tutorial]
+* [Italics and Bold](https://github.com/ThomasSmidt/Studieteknik/blob/main/1.png)
+* [Headers](https://github.com/ThomasSmidt/Studieteknik/blob/main/7.png)
+* [Links](https://github.com/ThomasSmidt/Studieteknik/blob/main/8.png)
+* [Images](https://github.com/ThomasSmidt/Studieteknik/blob/main/4.png)
+* [Blockquotes](https://github.com/ThomasSmidt/Studieteknik/blob/main/5.png)
+* [Lists](https://github.com/ThomasSmidt/Studieteknik/blob/main/6.png)
+* [Paragraphs](https://github.com/ThomasSmidt/Studieteknik/blob/main/9.png)
+

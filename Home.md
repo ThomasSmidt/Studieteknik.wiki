@@ -1,6 +1,6 @@
 # Studieteknik
 
-### [Se Målpind]()
+### [Se Målpind](https://github.com/ThomasSmidt/Studieteknik/wiki/2nd-page)
 ### Markdown [Tutorial]
 * [Italics and Bold](https://github.com/ThomasSmidt/Studieteknik/blob/main/1.png)
 * [Headers](https://github.com/ThomasSmidt/Studieteknik/blob/main/7.png)

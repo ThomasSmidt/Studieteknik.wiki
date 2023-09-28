@@ -19,8 +19,13 @@ Softwareudviklingsmodeller:
 * Agile
 
 Wireframe:
-![Wireframe](https://github.com/ThomasSmidt/Studieteknik/blob/main/IMG_20230928_093443.jpg)
-Use case:
-![Use case]()
-Mockup:
-![Mockup](https://github.com/ThomasSmidt/Studieteknik/blob/main/Mockup.PNG)
+![Wireframe](https://github.com/ThomasSmidt/Studieteknik/blob/main/IMG_20230928_093443.jpg)  
+
+Use case:  
+
+![Use case]()  
+
+Mockup:  
+
+![Mockup](https://github.com/ThomasSmidt/Studieteknik/blob/main/Mockup.PNG)  
+

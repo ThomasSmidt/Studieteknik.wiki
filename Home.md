@@ -12,3 +12,8 @@
 
 [My Board](https://github.com/users/ThomasSmidt/projects/2/views/1)
 
+Softwareudviklingsmodeller:
+
+* Vandfaldsmodellen
+* Agile
+* Agile

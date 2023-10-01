@@ -23,8 +23,8 @@ Wireframe:
 
 Use case:  
 
-![Use case]()  
-
+![Use case](https://github.com/ThomasSmidt/Studieteknik/blob/main/received_1160948121531411.webp)  
+![Use case beskrivelse](https://github.com/ThomasSmidt/Studieteknik/blob/main/UseCaseBeskrivelse.PNG)
 Mockup:  
 
 ![Mockup](https://github.com/ThomasSmidt/Studieteknik/blob/main/Mockup.PNG)  
